@@ -52,11 +52,11 @@ export const IntroductionSection: React.FC = () => {
             <div className="p-6 rounded-2xl bg-gradient-to-br from-[#0c1424] to-[#090d18] border border-[#d4af37]/30 shadow-[0_0_25px_rgba(212,175,55,0.12)]">
               <h3 className="text-xl font-bold text-amber-300 mb-3 flex items-center gap-2">
                 <Cpu className="w-5 h-5 text-amber-400" />
-                <span>الحل المبتكر: معادلة البصمة المزدوجة</span>
+                <span>الحل المبتكر: ربط المؤشرات الأربعة وحماية المواقع البريئة</span>
               </h3>
               
               <p className="text-slate-300 text-sm sm:text-base leading-relaxed mb-4">
-                طورت مبادرة <strong className="text-white">رواد الذكاء الاصطناعي</strong> خوارزمية تكامل تعتمد على رصد مؤشرين لا يمكن للمهربين إخفاؤهما من الفضاء:
+                لا يُصدر <strong className="text-white">«حِصْن»</strong> أي إنذار لمؤشر منفرد؛ بل يفرّق بين التجمعات الطبيعية (كالحراج والأسواق) والمناطق المعزولة، ويشترط تقاطع أربعة مؤشرات في الموقع نفسه:
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
@@ -65,9 +65,9 @@ export const IntroductionSection: React.FC = () => {
                     <Flame className="w-5 h-5" />
                   </div>
                   <div>
-                    <h4 className="text-sm font-bold text-red-300">حرارة ليلية مستمرة</h4>
+                    <h4 className="text-sm font-bold text-red-300">الانبعاث الحراري الليلي</h4>
                     <p className="text-xs text-slate-300 mt-1 leading-snug">
-                      انبعاثات حرارية صناعية (&gt; 330K) تصدر عن مولدات ومعدات تقطير كيميائي تعمل ليلاً.
+                      حرارة محركات ومولدات مستمرة ليلاً مميّزة عن الصخور الشمسية.
                     </p>
                   </div>
                 </div>
@@ -77,9 +77,33 @@ export const IntroductionSection: React.FC = () => {
                     <Trees className="w-5 h-5" />
                   </div>
                   <div>
-                    <h4 className="text-sm font-bold text-emerald-300">نبات طيفي شاذ</h4>
+                    <h4 className="text-sm font-bold text-emerald-300">الشذوذ الطيفي النباتي</h4>
                     <p className="text-xs text-slate-300 mt-1 leading-snug">
-                      طفرة في مؤشر NDVI (&gt; 0.35) تدل على زراعة مموهة مروية اصطناعياً في قلب الصحراء.
+                      طفرة NDVI أو أغطية تمويه غير مفسّرة في بيئة صحراوية.
+                    </p>
+                  </div>
+                </div>
+
+                <div className="p-3.5 rounded-xl bg-[#121b2f] border border-sky-500/30 flex items-start gap-3">
+                  <div className="p-2 rounded-lg bg-sky-500/20 text-sky-400 shrink-0">
+                    <Layers className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <h4 className="text-sm font-bold text-sky-300">كثافة الحركة غير الطبيعية</h4>
+                    <p className="text-xs text-slate-300 mt-1 leading-snug">
+                      فصل زحام الحراج والأسواق عن التجمعات المتكررة في المناطق النائية.
+                    </p>
+                  </div>
+                </div>
+
+                <div className="p-3.5 rounded-xl bg-[#121b2f] border border-amber-500/30 flex items-start gap-3">
+                  <div className="p-2 rounded-lg bg-amber-500/20 text-amber-400 shrink-0">
+                    <AlertTriangle className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <h4 className="text-sm font-bold text-amber-300">إشارات الاتصالات غير المصرحة</h4>
+                    <p className="text-xs text-slate-300 mt-1 leading-snug">
+                      رصد الأجهزة اللاسلكية والطرفيات غير المسجّلة خارج التغطية المدنية.
                     </p>
                   </div>
                 </div>

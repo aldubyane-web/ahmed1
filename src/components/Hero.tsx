@@ -67,7 +67,7 @@ export const Hero: React.FC = () => {
 
         {/* Subtitle / Strategic Abstract */}
         <p className="text-base sm:text-lg text-slate-300 max-w-3xl leading-relaxed mb-10 font-normal">
-          منظومة استخبارية جيومكانية ذكية تعيد ابتكار توظيف بيانات حرائق ناسا <span className="text-amber-300 font-semibold">(MODIS & VIIRS)</span> والأطياف النباتية <span className="text-amber-300 font-semibold">(Sentinel-2)</span>، لكشف أوكار التصنيع السري ومستودعات التهريب ومزارع النباتات المحظورة عبر خوارزميات الاستشعار الحراري الليلي المستمر.
+          منظومة استخبارية جيومكانية تفرّق تلقائياً بين الحركة الطبيعية في <span className="text-emerald-300 font-semibold">الحراج والأسواق والمناطق المعتمدة</span> وبين التجمعات المشبوهة في <span className="text-amber-300 font-semibold">المناطق النائية</span>، ولا تُصدر أي إنذار إلا عند تقاطع المؤشرات الأربعة: الحرارة الليلية، الشذوذ الطيفي، كثافة الحركة، وإشارات الاتصالات غير المصرح بها.
         </p>
 
         {/* CTA Buttons */}
@@ -93,13 +93,13 @@ export const Hero: React.FC = () => {
         <div className="w-full max-w-5xl grid grid-cols-2 md:grid-cols-4 gap-4 p-5 rounded-2xl bg-[#090e18]/90 border border-[#d4af37]/30 shadow-[0_10px_35px_rgba(0,0,0,0.7)] backdrop-blur-md">
           
           <div className="flex flex-col items-center p-3 rounded-xl bg-[#0e1422]/70 border border-slate-800">
-            <span className="text-xs text-slate-400 font-medium mb-1">دقة التحقق والخوارزمية</span>
+            <span className="text-xs text-slate-400 font-medium mb-1">دقة التأكيد المتقاطع</span>
             <div className="flex items-baseline gap-1">
               <span className="text-2xl sm:text-3xl font-black text-amber-400 font-mono">
-                {SYSTEM_METRICS.accuracy_rate}%
+                {SYSTEM_METRICS.forensic_accuracy_rate}%
               </span>
             </div>
-            <span className="text-[11px] text-emerald-400 font-semibold mt-1">تأكيد طيفي وحراري مزدوج</span>
+            <span className="text-[11px] text-emerald-400 font-semibold mt-1">ربط 4 مؤشرات معاً</span>
           </div>
 
           <div className="flex flex-col items-center p-3 rounded-xl bg-[#0e1422]/70 border border-slate-800">
@@ -117,7 +117,7 @@ export const Hero: React.FC = () => {
             <span className="text-xs text-slate-400 font-medium mb-1">تصفية الإنذارات الكاذبة</span>
             <div className="flex items-baseline gap-1">
               <span className="text-xl sm:text-2xl font-black text-slate-400 font-mono line-through">
-                124
+                {SYSTEM_METRICS.initial_alerts}
               </span>
               <span className="text-xs text-slate-500">←</span>
               <span className="text-2xl sm:text-3xl font-black text-emerald-400 font-mono">

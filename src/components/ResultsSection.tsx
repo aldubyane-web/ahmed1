@@ -226,7 +226,7 @@ export const ResultsSection: React.FC = () => {
 
         </div>
 
-        {/* Committee Presentation Highlight (Phase 2) */}
+        {/* Committee Presentation Highlight (Phase 3) */}
         <div className="p-8 rounded-3xl bg-gradient-to-r from-[#0d1627] via-[#0f1d33] to-[#0d1627] border-2 border-[#d4af37]/60 shadow-[0_0_40px_rgba(212,175,55,0.25)] mb-12">
           <div className="flex flex-col md:flex-row items-center justify-between gap-6">
             <div className="space-y-2">
@@ -234,18 +234,18 @@ export const ResultsSection: React.FC = () => {
                 صيغة العرض التنفيذي أمام اللجان الرسمية
               </span>
               <h4 className="text-xl sm:text-2xl font-black text-white leading-tight">
-                "نظامنا يكشف بدقة 1 كم، ويؤكد بدقة 10 متر حراري و 10 متر راداري، ويقلل البلاغات الكاذبة بنسبة 90%"
+                «لا إنذار لمؤشر منفرد؛ نحمي الحراج والأسواق البريئة تلقائياً، ونرشد الجهود الأمنية للأهداف التي تتقاطع فيها المؤشرات الأربعة في موقع معزول»
               </h4>
               <p className="text-xs sm:text-sm text-slate-300 max-w-3xl leading-relaxed">
-                بفضل دمج رادار <strong className="text-amber-300">Sentinel-1 InSAR Coherence</strong> الذي يثبت الحفر والتمويه تحت السحب والظلام مع حراري <strong className="text-amber-300">Landsat 8/9 TIRS Band 10</strong> الذي يحسم مصادر احتراق المحركات عن صخور البازلت، أصبحت منظومة "حِصْن" مؤهلة بالكامل للاعتماد الأمني الجنائي.
+                بفضل دمج فلتر <strong className="text-emerald-300">سياق الحركة الجغرافي</strong> وبوابة <strong className="text-amber-300">تقاطع المؤشرات الأربعة</strong> (الحرارة الليلية، الشذوذ الطيفي، كثافة الحركة غير الطبيعية، وإشارات الاتصالات غير المصرح بها)، انخفضت {SYSTEM_METRICS.initial_alerts} رصداً أولياً إلى {SYSTEM_METRICS.filtered_verified_targets} أهداف متقاطعة مع حماية {SYSTEM_METRICS.protected_benign_zones_count} نماذج لمناطق تجارية وصناعية وعامة معتمدة.
               </p>
             </div>
 
             <div className="flex flex-col items-center gap-2 shrink-0">
-              <div className="text-center font-mono p-4 rounded-2xl bg-black/60 border border-[#d4af37]/40 min-w-[170px]">
+              <div className="text-center font-mono p-4 rounded-2xl bg-black/60 border border-[#d4af37]/40 min-w-[180px]">
                 <span className="text-xs text-slate-400 block">انخفاض البلاغات الكاذبة</span>
-                <span className="text-4xl font-black text-emerald-400">90.0%</span>
-                <span className="text-[10px] text-amber-300 block mt-1">تأكيد جنائي حاسم</span>
+                <span className="text-4xl font-black text-emerald-400">{SYSTEM_METRICS.false_alarm_reduction_percentage}%</span>
+                <span className="text-[10px] text-amber-300 block mt-1">حماية كاملة للمواقع البريئة</span>
               </div>
             </div>
           </div>
